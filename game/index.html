@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fugitive of the Ninth Gate — 10-district stealth</title>
+<meta name="description" content="3D stealth: 10 districts, 24–28 wardens each, causal quests, adaptive music, 77 embedded models."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%232ee6c8'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css"></head><body><div id="app">
+<canvas id="game" aria-label="Game world"></canvas><div id="vignette" aria-hidden="true"></div><div id="hud" aria-hidden="false"><section id="quest"></section>
+<div id="compass">◆ N · HIDDEN</div><div id="obj-arrow"><span id="obj-arrow-i">➤</span><b id="obj-dist">◆ 0m</b></div><section class="pplate">
+<span class="pport" aria-hidden="true"><span class="pinits">KV</span></span><span class="pmeta"><span class="pname">Kael Vane</span><span class="prole">Portal-Warden · Fugitive</span>
+<span class="pbars"><i id="veil-bar"></i></span><span id="rchips"></span></span></section><button id="pause-btn" aria-label="Pause">❚❚</button><div id="detection" role="status"></div>
+<div id="toast" role="status" aria-live="polite"></div><div id="prompt" role="status" aria-live="polite"></div><nav id="hotbar">
+<span class="slot" id="slot-veil" title="Q Veil: unseen 3.5s"><kbd>Q</kbd><span class="sicon" aria-hidden="true">✦</span><span class="sname">Veil·hide</span></span>
+<span class="slot" id="slot-moth" title="R Moth: lure wardens"><kbd>R</kbd><span class="sicon" aria-hidden="true">☾</span><span class="sname">Moth·lure</span></span>
+<span class="slot" id="slot-dash" title="F Dash: 2.6m burst"><kbd>F</kbd><span class="sicon" aria-hidden="true">≫</span><span class="sname">Dash·2.6m</span></span>
+<span class="slot" id="slot-interact"><kbd>E</kbd><span class="sicon" aria-hidden="true">⚷</span><span class="sname">Interact</span></span></nav><div class="mmwrap">
+<canvas id="minimap" width="176" height="176"></canvas></div></div><div id="panel"></div><noscript><p class="noscript">Needs JavaScript.</p></noscript></div><script>
+/* Registry: 77 embedded models (76 GLB + sky), grouped below. Each
+   assets/*.min.js header: source GLB SHA-256+size; GLB generator
+   names its build_*.py (73/76; kael/board/warden descriptive). */
+const MODEL_ASSETS = [
+"kael","corin","guard","elite","civilian","civilianf","old","child","luma","moth","warden","board","portal","skybox",
+"house","houseb","housec","housed","counting","stall","cart","crates","hay","well","fence",
+"treeoak","treemaple","treepine","treewillow","treeblossom","treebirch","grass","reeds","bush","shrub","fern","rocks","log","pathstone",
+"lantern","fountain","bridge","towngate","signpost","barge","belltower","hut","press","watertower","coop","ship","crane","searchlight","cottage","forge","barn","horse","patrolcart",
+"chapel","bell","archive","lighthouse","lens","keeper","loco","railgate","crystal","alcove","sluice","stage","facade","throne","monument","countint","bargeint","ansel","chancellor",];
+/* Loader: three.js, registry, then modules in dependency order. */
+for(const src of["vendor/three.min.js",...MODEL_ASSETS.map((k)=>`assets/${k}.min.js`),"src/glb.js","src/data.js","src/characters.js","src/environment.js","src/audio.js","src/main.js"]){const e=document.createElement("script");e.src=src;e.async=false;document.body.append(e);}</script></body></html>
