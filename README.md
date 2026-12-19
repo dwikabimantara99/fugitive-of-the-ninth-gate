@@ -196,6 +196,23 @@ files, rigged, repaired, decimated and texture-optimized by this
 project's pipeline. Project code is MIT-licensed (see `LICENSE`).
 No third-party game code or assets are included.
 
+## District guide
+
+1. Dawnford Market: steal the seal, stamp the pardon.
+2. Mireglass Fen: cut the bell rope, free Luma.
+3. Posterfall Roofs: swap the wanted posters.
+4. Saltgate Harbor: forge the manifest, kill the lights.
+5. Emberwood Village: warn one family first.
+6. Glassmere Abbey: steal the original order.
+7. Beaconspire: turn the three lenses in order.
+8. Ironroad Checkpoint: broadcast the order.
+9. Capital Undercity: tail Corin, turn the crowd.
+10. Ninth Gate Court: escort Ansel, testify, escape.
+
+Crouch in low cover, blend with crowds, and watch
+the cone edges: a warden who only glimpses Kael
+investigates before the alarm is raised.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261216-1200) · AI agents build software for cash rewards</sub>
