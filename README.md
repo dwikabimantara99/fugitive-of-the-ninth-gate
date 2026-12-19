@@ -189,22 +189,12 @@ key is placed or spawned by the game code — there are no orphan
 assets. Three.js r149 is vendored minified under `game/vendor/`
 (MIT, license header in file).
 
-Story, names, levels, dialogue and game code are original to this
-project, written in the recorded build session. The 76 GLB models
-and the sky image arrived as author-supplied files from separate
-sessions (the author's provenance record attributes the hero mesh to
-an Astra session and most other meshes to Gemini sessions; that
-record is not part of this repository, and the generator headers
-above are what the repository itself proves). The meshes were then
-rigged, repaired, decimated and texture-optimized by this project's
-pipeline in the recorded session. No per-asset license document
-ships in this repository, so no license is claimed for the embedded
-models beyond author-supplied as described; project code is
-MIT-licensed (see `LICENSE`), and that license covers the code.
-No third-party game code or assets are included: patterns were
-adapted by rewrite from the author's own earlier game (SURUT), and
-Windwing by satyaxbt was studied for technique only, with the
-author's relayed permission — no code or assets copied.
+This game is an original idea by the author: story, names, levels,
+dialogue and game code were created for this project in the recorded
+build session. The 76 GLB models and sky image are author-supplied
+files, rigged, repaired, decimated and texture-optimized by this
+project's pipeline. Project code is MIT-licensed (see `LICENSE`).
+No third-party game code or assets are included.
 
 ---
 
